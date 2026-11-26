@@ -7,6 +7,10 @@ compile_sass = true
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = true
 
+generate_feeds = true
+feed_filenames = ["rss.xml"]
+feed_limit = 20
+
 [markdown]
 
 [markdown.highlighting]

@@ -12,10 +12,10 @@ Now this blog is for the people who want a quick guide on installation the softw
 Anyways, the installation part is quite simple, go to the official <a href="https://www.openutau.com/" class="button-link-accent" target="_blank">OpenUtau website</a>, and install OpenUtau bassed on your operating system.
 <img src="/openutaublog/openUtauDownload.png" alt="OpenUtau download">
 
-Now, after installation open the application and you will be greeted with this screen, 
+Now, after installation open the application and you will be greeted with this screen,
 <img src="/openutaublog/openutauhomepage.png" alt="OpenUtau homepage">
 
-Now, click on the new project and you will be finding this screen,  
+Now, click on the new project and you will be finding this screen,
 <img src="/openutaublog/OpenUtauProj.png" alt="OpenUtau project page">
 
 Now, before we make our first song, we first need to install our singer and if it isn't obvious by the site, we shall be using kasane teto for this one. To get her voicebank, visit the official page of <a href="https://kasaneteto.jp/utau/" class="button-link-accent" target="_blank">Kasane Teto</a> and install either the japanese library set <span class="text-muted">(the first one)</span> or the english library set <span class="text-muted">(the tenth one)</span>. In this tutorial we installed the japanese library set.
@@ -28,7 +28,7 @@ Well there you have it, we have successfully installed OpenUtau and Kasane Teto.
 Now, if you have arrived to this part I assume you have installed OpenUtau but can't seem to figure out what to do next. Well I was at the same situation after installing so hopefully this blog should be able to help you out with what you can do, with a simple walkthrough of my terrible recreation of the happy birthday song, by yours truly.
 <br>
 <br>
-<span class="text-accent">Quick Disclaimer:</span> 
+<span class="text-accent">Quick Disclaimer:</span>
 ok to be fair I'm not at all experienced with making music and so I'm not really familiar with how the terminologies work and so this is just my interpretation and so do take it with a grain of salt and this is not a tutorial this is just how i managed to start out.
 <br>
 <br>
